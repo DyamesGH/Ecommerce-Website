@@ -1,0 +1,17 @@
+.not-found-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;        /* center align text for small screens */
+  padding: 0 20px;  
+}
+
+.not-found-message{
+  font-size: clamp(40px, 10vw, 100px);
+  /* 
+     clamp(min, preferred, max)
+     → at least 40px, scales with viewport (10vw), 
+       but won’t exceed 100px
+  */
+}
